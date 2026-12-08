@@ -1,0 +1,15 @@
+U-2-Net model (converted to TensorFlow Lite)
+
+This repository distributes a converted copy of the U-2-Net model weights
+(u2net.onnx, MD5 60024c5c889badc19c04ad937298a77b, as distributed by rembg).
+
+U-2-Net: Going Deeper with Nested U-Structure for Salient Object Detection
+Copyright (c) 2020 Xuebin Qin, Zichen Zhang, Chenyang Huang, Masood Dehghan,
+Osmar R. Zaiane and Martin Jagersand
+https://github.com/xuebinqin/U-2-Net
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Modifications: the ONNX model was converted to TensorFlow Lite format with
+onnx2tf (TensorFlow converter backend), with weights stored as float16.
+Input: NHWC [1, 320, 320, 3] float32. The first output (named PartitionedCall:0)
+corresponds to the original first output (d0).
